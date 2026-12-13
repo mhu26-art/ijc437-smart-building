@@ -30,6 +30,6 @@ python -m pip install -r requirements.txt
 python analysis.py
 ```
 
-The console displays Table 1 and the charts open in two windows. Close both chart windows to finish the run. Results are saved in `outputs/`.
+The console displays Table 1 and the charts open in two windows. 
 
 
