@@ -1,0 +1,4 @@
+cluster,cycles,mean_cycle_power_w,median_cycle_power_w,mean_cycle_peak_w,mean_pv_power_w,mean_pv_peak_w,mean_zero_readings
+Flagged: zero-heavy cycle,8,2000.4,2223.1,6489.2,168.9,1780.9,137.1
+Higher-demand profile,249,4130.3,4172.2,7705.3,807.2,3769.0,0.0
+Lower-demand profile,108,2834.0,2891.0,4891.5,357.9,2227.8,0.1
