@@ -25,6 +25,8 @@ The complete code is in [analysis.py](https://github.com/mhu26-art/ijc437-smart-
 2. Download the Excel workbook from the dataset link above. Save it as `data/dataset.xlsx` inside the project folder.
 3. Open a terminal in that folder and run:
 
+The first command installs the packages listed in `requirements.txt`; the second runs the analysis script.
+
 ```bash
 python -m pip install -r requirements.txt
 python analysis.py
