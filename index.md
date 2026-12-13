@@ -4,6 +4,8 @@ layout: default
 
 # Smart Building Electricity Demand
 
+By Miaoyi Hu
+
 This IJC437 project uses Python to group 24-hour electricity-demand profiles from a smart building and compare their photovoltaic (PV) generation. The analysis uses the `building_energy` worksheet from the [provided dataset](https://doi.org/10.5281/zenodo.6778782).
 
 ## Key findings
@@ -40,4 +42,4 @@ The code walkthrough video (maximum four minutes) will be added before submissio
 
 ## Profile
 
-[My GitHub profile](https://github.com/mhu26-art)
+[Miaoyi Hu on GitHub](https://github.com/mhu26-art)
