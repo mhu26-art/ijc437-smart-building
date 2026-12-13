@@ -2,7 +2,9 @@
 
 By Miaoyi Hu
 
-This IJC437 project uses Python to group 24-hour electricity-demand profiles from a smart building and compare their photovoltaic (PV) generation. The analysis uses the `building_energy` worksheet from the [provided dataset](https://doi.org/10.5281/zenodo.6778782).
+## Project overview
+
+This project examines smart-building electricity demand and photovoltaic (PV) generation using the `building_energy` worksheet from the [full-year IoT dataset](https://doi.org/10.5281/zenodo.6778782). It asks whether daily electricity-demand profiles can be grouped into distinct patterns, and how recorded PV generation differs between those groups. Python is used to screen cycles, calculate 24-hour profiles and compare K-means clusters.
 
 ## Key findings
 
