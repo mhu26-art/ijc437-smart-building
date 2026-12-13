@@ -19,7 +19,7 @@ The data has no calendar dates. These patterns cannot establish weekdays, occupa
 
 ## Code and running instructions
 
-Download the [project files](https://github.com/mhu26-art/ijc437-smart-building/archive/refs/heads/main.zip). The complete code is in [analysis.py](https://github.com/mhu26-art/ijc437-smart-building/blob/main/analysis.py).
+The complete code is in [analysis.py](https://github.com/mhu26-art/ijc437-smart-building/blob/main/analysis.py).
 
 1. Install Python 3.10 or later.
 2. Download the Excel workbook from the dataset link above. Save it as `data/dataset.xlsx` inside the project folder.
@@ -30,6 +30,4 @@ python -m pip install -r requirements.txt
 python analysis.py
 ```
 
-The console displays Table 1 and the charts open in two windows. 
-
-
+The console displays Table 1 and the charts open in two windows.
