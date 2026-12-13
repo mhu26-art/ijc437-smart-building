@@ -32,10 +32,4 @@ python analysis.py
 
 The console displays Table 1 and the charts open in two windows. Close both chart windows to finish the run. Results are saved in `outputs/`.
 
-## Video walkthrough
 
-The code walkthrough video (maximum four minutes) will be added before submission.
-
-## Profile
-
-[Miaoyi Hu on GitHub](https://github.com/mhu26-art)
