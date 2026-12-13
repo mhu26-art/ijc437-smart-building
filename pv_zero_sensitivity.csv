@@ -1,5 +1,0 @@
-cluster,scenario,cycles,all_zero_pv_cycles_in_group,mean_pv_power_w,mean_hourly_pv_peak_w,mean_hourly_pv_peak_hour
-Higher-demand profile,all_primary_cycles,249,3,807.1816432396253,3063.181726907629,13
-Higher-demand profile,excluding_all_zero_pv,246,3,817.0253218157183,3100.5376016260147,13
-Lower-demand profile,all_primary_cycles,108,12,357.88364840534985,1663.4089506172838,12
-Lower-demand profile,excluding_all_zero_pv,96,12,402.6191044560184,1871.3350694444443,12
